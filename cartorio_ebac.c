@@ -102,14 +102,10 @@ int deletar() //função responsável por deletar usuários
 	file = fopen(cpf, "r"); //abre o arquivo, "r" de Read/ler a informação
 	fclose(file);
 	
-	if(file == NULL)
-	{
+	if(file == NULL) {
 		printf("\nO usuário não se encontra no sistema! \n\n");
-	}
-	
-	else
-	{
-	remove(cpf);
+	} else {
+		remove(cpf);
 		printf("\nUsuário deletado!\n\n");
 	}
 	
